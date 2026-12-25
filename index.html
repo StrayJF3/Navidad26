@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Regalo de Navidad 🎄</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Mountains+of+Christmas:wght@400;700&family=Poppins:wght@300;400;600&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <!-- Nieve -->
+  <div class="snow" id="snow" aria-hidden="true"></div>
+
+  <main class="stage">
+    <!-- Tarjeta / Regalo -->
+    <div class="card" id="card">
+      <!-- Lomo rojo del libro -->
+      <div class="spine"></div>
+
+      <!-- Portada (se abre) -->
+      <div class="cover" id="cover">
+        <div class="ribbon">🎀</div>
+        <h1 class="title">Mi Regalo de <br />Navidad 🎄</h1>
+        <p class="subtitle">
+          Solo para decirte que tú eres la estrella de mi vida…
+        </p>
+
+        <div class="photo-frame">
+          <img src="ken.jpg" alt="Nosotros" class="photo" />
+          <span class="te-amo">Te Amo</span>
+          <div class="lights" aria-hidden="true"></div>
+        </div>
+
+        <button class="open-btn" id="openBtn">Abrir Regalo →</button>
+
+        <div class="holly" aria-hidden="true">🌿🍬🎄🍬🌿</div>
+      </div>
+
+      <!-- Interior (se revela) -->
+      <div class="inside">
+        <div class="inside-content">
+          <img src="imagne.jpeg" alt="Nosotros" class="inside-photo" />
+          <h2 class="inside-title">Feliz Navidad, mi amor ❤️</h2>
+          <p class="inside-text" id="message">
+            Cada luz que brilla esta Navidad me recuerda a ti. Gracias por ser
+            mi regalo favorito, mi abrazo tibio en el frío de diciembre y la
+            razón por la que cada día se siente como fiesta. Te amo hoy, mañana
+            y toda la vida. 🎄✨
+          </p>
+          <p class="sign">Con todo mi corazón 💌</p>
+          <button class="close-btn" id="closeBtn">↩ Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <audio id="jingle" preload="auto">
+    <source
+      src="https://actions.google.com/sounds/v1/holidays/jingle_bells.ogg"
+      type="audio/ogg"
+    />
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
